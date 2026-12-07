@@ -23,7 +23,12 @@
 		"coverage": "c8 node --test"
 	},
 	"keywords": [
-		"mdm"
+		"mdm",
+		"macos",
+		"windows",
+		"device-management",
+		"managed-device",
+		"enrollment"
 	],
 	"author": "Tierney Cyren <hello@bnb.im>",
 	"license": "MIT",
@@ -37,8 +42,11 @@
 		"url": "git+https://github.com/cutenode/is-mdm.git"
 	},
 	"type": "commonjs",
+	"engines": {
+		"node": ">=20"
+	},
 	"bugs": {
 		"url": "https://github.com/cutenode/is-mdm/issues"
 	},
-	"homepage": "https://github.com/cutenode/is-mdm#readme"
+	"homepage": "https://cutenode.io/is-mdm/"
 }
